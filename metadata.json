@@ -1,0 +1,6 @@
+{
+  "name": "VeroHome",
+  "description": "Verified residential property marketplace and transparent tour platform for buyers, renters, and independent landlords.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
